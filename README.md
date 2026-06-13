@@ -1,0 +1,2 @@
+# exchangerate_platfrom_prototype
+汇率管理平台的原型验证
